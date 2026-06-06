@@ -1,0 +1,96 @@
+
+from PyQt5 import QtCore, QtGui, QtWidgets
+
+
+class Ui_Form(object):
+    def setupUi(self, Form):
+        Form.setObjectName("Form")
+        Form.resize(1121, 740)
+        self.okokok = QtWidgets.QPushButton(Form)
+        self.okokok.setGeometry(QtCore.QRect(400, 50, 181, 91))
+        self.okokok.setObjectName("okokok")
+        self.gogogo = QtWidgets.QPushButton(Form)
+        self.gogogo.setGeometry(QtCore.QRect(90, 610, 181, 91))
+        self.gogogo.setObjectName("gogogo")
+        self.gogogo.hide()
+        self.verticalLayoutWidget = QtWidgets.QWidget(Form)
+        self.verticalLayoutWidget.setGeometry(QtCore.QRect(110, 20, 121, 154))
+        self.verticalLayoutWidget.setObjectName("verticalLayoutWidget")
+        self.verticalLayout = QtWidgets.QVBoxLayout(self.verticalLayoutWidget)
+        self.verticalLayout.setContentsMargins(0, 0, 0, 0)
+        self.verticalLayout.setObjectName("verticalLayout")
+        self.aa = QtWidgets.QLabel(self.verticalLayoutWidget)
+        self.aa.setObjectName("aa")
+        self.verticalLayout.addWidget(self.aa)
+        self.cc = QtWidgets.QLabel(self.verticalLayoutWidget)
+        self.cc.setObjectName("cc")
+        self.verticalLayout.addWidget(self.cc)
+        self.verticalLayoutWidget_2 = QtWidgets.QWidget(Form)
+        self.verticalLayoutWidget_2.setGeometry(QtCore.QRect(230, 20, 141, 154))
+        self.verticalLayoutWidget_2.setObjectName("verticalLayoutWidget_2")
+        self.verticalLayout_2 = QtWidgets.QVBoxLayout(self.verticalLayoutWidget_2)
+        self.verticalLayout_2.setContentsMargins(0, 0, 0, 0)
+        self.verticalLayout_2.setObjectName("verticalLayout_2")
+        self.bb = QtWidgets.QLineEdit(self.verticalLayoutWidget_2)
+        self.bb.setObjectName("bb")
+        self.verticalLayout_2.addWidget(self.bb)
+        self.dd = QtWidgets.QLineEdit(self.verticalLayoutWidget_2)
+        self.dd.setObjectName("dd")
+        self.verticalLayout_2.addWidget(self.dd)
+        self.ee = QtWidgets.QTextEdit(Form)
+        self.ee.setGeometry(QtCore.QRect(50, 200, 1021, 371))
+        self.ee.setObjectName("ee")
+        self.ff = QtWidgets.QLineEdit(Form)
+        self.ff.setGeometry(QtCore.QRect(600, 90, 139, 20))
+        self.ff.setObjectName("ff")
+        self.verticalLayoutWidget_3 = QtWidgets.QWidget(Form)
+        self.verticalLayoutWidget_3.setGeometry(QtCore.QRect(910, 20, 141, 154))
+        self.verticalLayoutWidget_3.setObjectName("verticalLayoutWidget_3")
+        self.verticalLayout_3 = QtWidgets.QVBoxLayout(self.verticalLayoutWidget_3)
+        self.verticalLayout_3.setContentsMargins(0, 0, 0, 0)
+        self.verticalLayout_3.setObjectName("verticalLayout_3")
+        self.bb_2 = QtWidgets.QLineEdit(self.verticalLayoutWidget_3)
+        self.bb_2.setObjectName("bb_2")
+        self.verticalLayout_3.addWidget(self.bb_2)
+        self.dd_2 = QtWidgets.QLineEdit(self.verticalLayoutWidget_3)
+        self.dd_2.setObjectName("dd_2")
+        self.verticalLayout_3.addWidget(self.dd_2)
+        self.verticalLayoutWidget_4 = QtWidgets.QWidget(Form)
+        self.verticalLayoutWidget_4.setGeometry(QtCore.QRect(790, 20, 121, 154))
+        self.verticalLayoutWidget_4.setObjectName("verticalLayoutWidget_4")
+        self.verticalLayout_4 = QtWidgets.QVBoxLayout(self.verticalLayoutWidget_4)
+        self.verticalLayout_4.setContentsMargins(0, 0, 0, 0)
+        self.verticalLayout_4.setObjectName("verticalLayout_4")
+        self.aa_2 = QtWidgets.QLabel(self.verticalLayoutWidget_4)
+        self.aa_2.setObjectName("aa_2")
+        self.verticalLayout_4.addWidget(self.aa_2)
+        self.cc_2 = QtWidgets.QLabel(self.verticalLayoutWidget_4)
+        self.cc_2.setObjectName("cc_2")
+        self.verticalLayout_4.addWidget(self.cc_2)
+
+        self.retranslateUi(Form)
+        QtCore.QMetaObject.connectSlotsByName(Form)
+
+    def retranslateUi(self, Form):
+        _translate = QtCore.QCoreApplication.translate
+        Form.setWindowTitle(_translate("Form", "Form"))
+        self.okokok.setText(_translate("Form", "確定"))
+        self.gogogo.setText(_translate("Form", "抽紅包"))
+        self.aa.setText(_translate("Form", "幾張?"))
+        self.cc.setText(_translate("Form", "幾人?"))
+        self.aa_2.setText(_translate("Form", "剩幾張"))
+        self.cc_2.setText(_translate("Form", "剩幾人"))
+
+
+
+
+
+
+if __name__ == "__main__":
+    import sys
+    app = QtWidgets.QApplication(sys.argv)
+    Form = QtWidgets.QWidget()
+    ui = Ui_Form()
+    ui.setupUi(Form)
+    Form.show()
+    sys.exit(app.exec_())
